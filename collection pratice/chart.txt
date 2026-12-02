@@ -1,0 +1,35 @@
+java.lang.Iterable (Interface)
+                              │
+                              ▼
+               java.util.Collection (Interface)
+         ┌────────────────────┼────────────────────┐
+         ▼                    ▼                    ▼
+  List (Interface)     Set (Interface)     Queue (Interface)
+   ├── ArrayList        ├── HashSet         ├── PriorityQueue
+   ├── LinkedList       │    └── LinkedHashSet └── Deque (Interface)
+   └── Vector           └── SortedSet (Intf)    ├── ArrayDeque
+        └── Stack            └── NavigableSet   └── LinkedList
+                                  └── TreeSet
+
+
+                 java.util.Map (Interface)
+         ┌────────────────────┼────────────────────┐
+         ▼                    ▼                    ▼
+      HashMap             Hashtable         SortedMap (Interface)
+         │                                         │
+         ▼                                         ▼
+   LinkedHashMap                         NavigableMap (Interface)
+                                                   │
+                                                   ▼
+                                                TreeMap
+
+
+
+
+
+
+                      java.lang.Object
+         ┌────────────────────┼────────────────────┐
+         ▼                    ▼                    ▼
+  java.util.Arrays   java.util.Collections   java.util.Objects
+  (For int[], etc.)  (For List, Set, Map)    (For any Object)
