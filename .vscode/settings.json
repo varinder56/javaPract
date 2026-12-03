@@ -1,0 +1,12 @@
+{
+    "code-runner.executorMap": {
+        "java": "cd $workspaceRoot && javac -d bin $fullFileName && java -cp bin $fileNameWithoutExt"
+    },
+
+    "autoSnippet.snippets": [
+  {
+    "pattern": "**/*.java",
+    "snippet": "Java Basic Template"
+  }
+]
+}
