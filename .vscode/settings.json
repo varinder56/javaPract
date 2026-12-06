@@ -8,5 +8,15 @@
     "pattern": "**/*.java",
     "snippet": "Java Basic Template"
   }
+],
+
+"files.watcherExclude": {
+  "**/bin/**": true,
+  "**/.git/**": true
+},
+"java.project.resourceFilters": [
+  "node_modules",
+  ".git",
+  "bin"
 ]
 }
