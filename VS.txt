@@ -15,3 +15,13 @@ Shortcuts keys->
 14. Ctrl+ H -> Replace 
 
 15. ctrl + alt ---> multitasking
+
+Close All Open Tabs: Ctrl + K then W (press Ctrl + K, release, then press W)
+
+Close Saved Tabs Only: Ctrl + K then U (press Ctrl + K, release, then press U)
+
+Close Current Active Tab: Ctrl + W
+
+Reopen Last Closed Tab: Ctrl + Shift + T
+
+Close All Other Tabs (keep only active): Right-click the active tab > Close Others (no default shortcut)

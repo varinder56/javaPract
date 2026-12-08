@@ -7,6 +7,8 @@ public class dq {
         System.out.println(deque.offerFirst(89));
         System.out.println(deque.offerLast(79));
         System.out.println(deque);
+        System.out.println(deque.pop());
+        System.out.println(deque);
 
         System.out.println(deque.peekFirst());
         System.out.println(deque.peekLast());
@@ -18,3 +20,4 @@ public class dq {
        
     }
 }
+//It can also be used as a stack. Same stack methods, like `.pop`, can be applied here. It is faster than the `Stack` class because it is unsynchronized, which uses thread overhead. 

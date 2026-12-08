@@ -20,7 +20,7 @@
     }
 } */
 
-public class generic{
+public class generic{ 
     public static void main(String[] args) {
        
         Box<Integer> box = new Box<>(123);
