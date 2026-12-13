@@ -15,6 +15,8 @@ public class dq {
         System.out.println(deque.peek());
         System.out.println(deque.pollFirst());
         System.out.println(deque.add(45));
+        deque.push(40);
+        System.out.println(deque.peek());
        
         System.out.println(deque);
        
