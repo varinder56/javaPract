@@ -32,25 +32,30 @@ class BankAcc{
         //!It will try to acquire a lock. If already locked, it will simply give `false`.
         //! And if able to acquire the lock, it will give `true`. 
         try {
-            if(!lock.tryLock(2000,TimeUnit.MILLISECONDS)){ System.out.println(Thread.currentThread().getName()+" Server busy transaction failed"); return;}
+            if(!lock.tryLock(2000,TimeUnit.MILLISECONDS))
+                { System.out.println(Thread.currentThread().getName()+" Server busy transaction failed"); return;}
+            //!Will try to acquire a lock within a specific time. If able to acquire,
+            //! give `true`. If not, give `false`. 
+            if(amount <= balance){
+                System.out.println(Thread.currentThread().getName()+" Proceeding with "+amount);
+                try {
+                    Thread.sleep(3000);
+                } catch (Exception e) {
+                    System.out.println(e.getMessage());
+                }
+                balance -= amount;
+                System.out.println(Thread.currentThread().getName()+" Transaction successful. Remaining balance : "+balance);
+            }
+            else
+            {
+                System.out.println(Thread.currentThread().getName()+" Insufficient balance");
+            }
         } catch (Exception e) {
             System.out.println(e.getMessage());
+            Thread.currentThread().interrupt();
         }
-        //!Will try to acquire a lock within a specific time. If able to acquire,
-        //! give `true`. If not, give `false`. 
-        if(amount <= balance){
-            System.out.println(Thread.currentThread().getName()+" Proceeding with "+amount);
-            try {
-                Thread.sleep(3000);
-            } catch (Exception e) {
-                System.out.println(e.getMessage());
-            }
-            balance -= amount;
-            System.out.println(Thread.currentThread().getName()+" Transaction successful. Remaining balance : "+balance);
-        }
-        else
-        {
-            System.out.println(Thread.currentThread().getName()+" Insufficient balance");
+        finally{
+            lock.unlock();
         }
     }
 
